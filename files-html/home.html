@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Home</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Edu+NSW+ACT+Cursive:wght@400..700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+      integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="../files-css/bootstrap.min.css" />
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="../files-css/main.css" />
+    <link rel="stylesheet" href="../files-css/media-query.css" />
+  </head>
+
+  <body>
+    <!-- Navbar -->
+    <nav class="fixed-top py-3 bg-dark">
+      <div class="container d-flex justify-content-between">
+        <h3 class="text-white">Welc<span>ome</span> h<span>ome</span></h3>
+        <button
+          id="logOut"
+          type="button"
+          class="btn btn-outline-danger fw-medium"
+        >
+          Log Out
+        </button>
+      </div>
+    </nav>
+
+    <!-- Welcome Section -->
+    <section
+      id="logIn"
+      class="min-vh-100 d-flex justify-content-center align-items-center"
+    >
+      <div class="container p-5 rounded-3 shadow-lg text-center">
+        <h1>
+          Welcome <span id="howUserName" class="text-white"></span
+          ><span class="text-white">!</span>
+        </h1>
+        <p class="mt-3">You have successfully logged in.</p>
+      </div>
+    </section>
+
+    <!-- Bootstrap JS -->
+    <script src="../files-js/bootstrap.bundle.min.js"></script>
+    <!-- Main JS -->
+    <script src="../files-js/main.js"></script>
+  </body>
+</html>

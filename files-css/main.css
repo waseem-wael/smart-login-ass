@@ -1,0 +1,66 @@
+/* 
+ font-family: "Edu NSW ACT Cursive",
+ cursive;
+*/
+
+#logIn {
+  background-color: #233142;
+}
+
+#logIn .container {
+  background-color: #455d7a;
+}
+
+#logIn .container h2 {
+  color: white;
+  font-family: "Edu NSW ACT Cursive";
+}
+
+#logIn .container h2 span {
+  color: #233142;
+}
+
+#logIn .container input,
+select {
+  outline: 2px solid rgb(165, 165, 165);
+  border: none;
+  transition: 0.4s;
+  background-color: #455d7a;
+}
+
+#logIn .container input:focus,
+select:focus {
+  outline: 2px solid white;
+}
+
+#logIn .container input::placeholder {
+  color: white;
+}
+
+#logIn .container button {
+  border: none;
+  outline: 1px solid #233142;
+  transition: 0.4s;
+  color: #233142;
+  font-family: "Edu NSW ACT Cursive";
+}
+
+#logIn .container button:hover {
+  background-color: #233142;
+  color: white;
+}
+
+/* Home */
+nav {
+  box-shadow: 0px -5px 25px -1px black;
+}
+
+nav #logOut {
+  font-family: "Edu NSW ACT Cursive";
+}
+nav h3 {
+  font-family: "Edu NSW ACT Cursive";
+}
+nav h3 span {
+  color: #455d7a;
+}

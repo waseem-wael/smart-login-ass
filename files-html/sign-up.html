@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sign Up</title>
+    <!-- google font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Edu+NSW+ACT+Cursive:wght@400..700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- font awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+      integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <!-- bootstrap css -->
+    <link rel="stylesheet" href="../files-css/bootstrap.min.css" />
+    <!-- main css -->
+    <link rel="stylesheet" href="../files-css/main.css" />
+    <!-- css media -->
+    <link rel="stylesheet" href="../files-css/media-query.css" />
+
+    <style>
+      .error {
+        color: #ff4d4d;
+        font-size: 14px;
+        width: 75%;
+        margin: 0 auto;
+        display: block;
+      }
+    </style>
+  </head>
+
+  <body>
+    <section
+      id="logIn"
+      class="min-vh-100 d-flex justify-content-center align-items-center"
+    >
+      <div class="container p-5 rounded-3 shadow-lg">
+        <h2 class="text-center fs-2 fw-bold">
+          <span>C</span>reate a new a<span>cc</span>ount
+        </h2>
+
+        <div class="row p-3">
+          <!-- NAME -->
+          <input
+            id="userName"
+            type="text"
+            placeholder="Enter your name"
+            class="w-75 mx-auto my-3 p-3 rounded-2 text-white"
+          />
+          <span id="nameError" class="error"></span>
+
+          <!-- EMAIL -->
+          <input
+            id="userEmail"
+            type="text"
+            placeholder="Enter email"
+            class="w-75 mx-auto my-3 p-3 rounded-2 text-white"
+          />
+          <span id="emailError" class="error"></span>
+
+          <!-- PASSWORD -->
+          <input
+            id="userPassword"
+            type="password"
+            placeholder="Enter password"
+            class="w-75 mx-auto my-3 p-3 rounded-2 text-white"
+          />
+          <span id="passwordError" class="error"></span>
+        </div>
+
+        <div class="w-100 row flex-column g-4">
+          <div
+            id="successMsg"
+            class="text-center my-2"
+            style="display: none; color: green; font-weight: bold"
+          >
+            <i class="fa-solid fa-circle-check"></i> Registration successful!
+          </div>
+
+          <button
+            id="Register"
+            class="py-2 w-50 mx-auto fs-5 fw-medium rounded-2"
+          >
+            Register
+            <i class="fa-solid fa-arrow-right-to-bracket fa-rotate-90"></i>
+          </button>
+          <button
+            id="pageLogIn"
+            class="py-2 w-50 mx-auto fs-5 fw-medium rounded-2"
+          >
+            logIn <i class="fa-regular fa-pen-to-square"></i>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- bootstrap js -->
+    <script src="../files-js/bootstrap.bundle.min.js"></script>
+    <!-- main js -->
+    <script src="../files-js/main.js"></script>
+  </body>
+</html>
